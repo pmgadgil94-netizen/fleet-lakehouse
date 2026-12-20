@@ -10,6 +10,7 @@ from pyspark.sql.types import (
 )
 
 
+# ECU1 provides location and movement signals.
 ecu1_schema = StructType(
     [
         StructField("lat", DoubleType(), nullable=True),
@@ -18,6 +19,7 @@ ecu1_schema = StructType(
     ]
 )
 
+# ECU2 provides engine and fuel usage signals.
 ecu2_schema = StructType(
     [
         StructField("fuel_pct", DoubleType(), nullable=True),
@@ -25,6 +27,7 @@ ecu2_schema = StructType(
     ]
 )
 
+# UCD aggregates signals from multiple ECUs.
 ucd_schema = StructType(
     [
         StructField("ecu1", ecu1_schema, nullable=True),
@@ -32,6 +35,7 @@ ucd_schema = StructType(
     ]
 )
 
+# VehicleEvent represents a single event for a vehicle, including metadata and UCD.
 vehicle_event_schema = StructType(
     [
         StructField("event_id", StringType(), nullable=False),

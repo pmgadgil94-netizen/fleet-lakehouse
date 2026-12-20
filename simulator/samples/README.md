@@ -1,5 +1,7 @@
 # Sample events
 
+<!-- Describes valid and malformed JSON event templates used by simulator tests. -->
+
 One template per `event_type`. The generator copies a template, then fills in the vehicle id, timestamp and signal values from the movement model.
 
 - The `.json` files are pretty-printed for reading. Real output files hold one event per line (JSON Lines).

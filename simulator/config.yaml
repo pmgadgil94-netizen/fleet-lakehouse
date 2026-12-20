@@ -1,0 +1,29 @@
+# Run timing and fleet size.
+run:
+  profile: functional
+  duration: 2m
+  vehicles: 50
+  seed: 42
+  speed_up: 1
+  tick_seconds: 1
+# Landing output and input file locations.
+output:
+  local_dir: ./out/landing
+  file_every_seconds: 5
+  max_events_per_file: 1000
+# Input data locations.
+samples_dir: ./simulator/samples
+sequences_file: ./simulator/sequences.yaml
+# Defect injection switches and rates.
+defects:
+  duplicates: {enabled: true, rate: 0.02}
+  late_events: {enabled: true, rate: 0.05, max_delay: 10m}
+  out_of_order: {enabled: true, rate: 0.01}
+  missing_ecu2: {enabled: true, rate: 0.01}
+  null_signals: {enabled: true, rate: 0.02, fields: [fuel_pct]}
+  malformed: {enabled: false, rate: 0.001}
+# Simulation profiles.
+profiles:
+  load:
+    vehicles: 5000
+    defects_enabled: false

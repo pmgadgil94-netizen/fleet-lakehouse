@@ -1,0 +1,18 @@
+# Weighted vehicle trip sequences.
+sequences:
+  - name: normal_trip
+    weight: 8
+    steps:
+      - {event: IGNITION_ON}
+      - {event: TELEMETRY, every: 1s, for: 5m}
+      - {event: IGNITION_OFF}
+  - name: trip_with_harsh_brake
+    weight: 2
+    steps:
+      - {event: IGNITION_ON}
+      - {event: TELEMETRY, every: 1s, for: 2m}
+      - {event: HARSH_BRAKE}
+      - {event: TELEMETRY, every: 1s, for: 2m}
+      - {event: IGNITION_OFF}
+# Random wait range between completed trips.
+idle_between_trips: {min: 30s, max: 5m}

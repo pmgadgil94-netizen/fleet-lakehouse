@@ -1,2 +1,7 @@
+# Local Python environment and generated caches.
 .venv/
 __pycache__/
+.pytest_cache/
+
+# Generated simulator output files.
+out/
