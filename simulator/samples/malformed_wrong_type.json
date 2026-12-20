@@ -1,0 +1,10 @@
+{
+  "event_id": "6f1c2a10-8d3b-5e47-9a21-3c5d7e9f1a07",
+  "vehicle_id": "V001",
+  "event_ts": "not-a-timestamp",
+  "event_type": "TELEMETRY",
+  "UCD": {
+    "ecu1": { "lat": "north", "lon": 73.8596, "speed_kmh": "fast" },
+    "ecu2": { "fuel_pct": 61.5, "engine_rpm": 2200 }
+  }
+}

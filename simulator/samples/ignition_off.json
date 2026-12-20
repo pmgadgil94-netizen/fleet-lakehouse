@@ -1,0 +1,10 @@
+{
+  "event_id": "6f1c2a10-8d3b-5e47-9a21-3c5d7e9f1a06",
+  "vehicle_id": "V001",
+  "event_ts": "2026-12-20T10:20:00.000Z",
+  "event_type": "IGNITION_OFF",
+  "UCD": {
+    "ecu1": { "lat": 18.5342, "lon": 73.8701, "speed_kmh": 0.0 },
+    "ecu2": { "fuel_pct": 60.6, "engine_rpm": 0 }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "event_id": "6f1c2a10-8d3b-5e47-9a21-3c5d7e9f1a04",
+  "vehicle_id": "V001",
+  "event_ts": "2026-12-20T10:15:32.123Z",
+  "event_type": "TELEMETRY",
+  "UCD": {
+    "ecu1": { "lat": 18.5235, "lon": 73.8594, "speed_kmh": 43.5 },
+    "ecu2": { "fuel_pct": null, "engine_rpm": 2150 }
+  }
+}

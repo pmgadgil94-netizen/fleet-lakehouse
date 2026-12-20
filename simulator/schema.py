@@ -34,6 +34,7 @@ ucd_schema = StructType(
 
 vehicle_event_schema = StructType(
     [
+        StructField("event_id", StringType(), nullable=False),
         StructField("vehicle_id", StringType(), nullable=False),
         StructField("event_ts", TimestampType(), nullable=False),
         StructField("event_type", StringType(), nullable=False),
